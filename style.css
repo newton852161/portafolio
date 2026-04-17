@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+img{
+
+    border-radius: 100%;
+    width: 200x;
+    height: 200px;
+    padding: 0%;
+    border: 5px solid rgb(255, 255, 255); 
+}
+
+header{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nombre{
+    
+    color: aliceblue;
+    text-align: center;
+
+
+}
+.nombre p{
+    font-size: 25px;
+    
+}
+
+.nombre h1{
+    padding: 20px;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+    justify-content: space-between;
+}
+
+.Contactos img{
+    height: 65px;
+    width: 65px;
+}
+
+.informacion {
+    text-align: justify;
+    width: 48%;
+    font-size: 35px;
+}
+
+.experiencia-personal{
+    width: 30%;
+    font-size: 35px;
+    
+}
+
+footer{
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    text-align: center;
+}
